@@ -1,0 +1,10 @@
+{
+  "phpcs.enable": true,
+  "phpcs.standard": "${workspaceFolder}/.phpcs.xml",
+  "phpcs.executablePath": "${workspaceFolder}/vendor/bin/phpcs",
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "ikappas.phpcs",
+  "files.associations": {
+    "*.php": "php"
+  }
+}
