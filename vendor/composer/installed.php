@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'yourname/rank-rocket-schema-creator',
-        'pretty_version' => '1.0.0+no-version-set',
-        'version' => '1.0.0.0',
-        'reference' => null,
+        'pretty_version' => 'dev-main',
+        'version' => 'dev-main',
+        'reference' => 'ffb257a1093959f3b253450f26f0c2439b22269a',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -56,9 +56,9 @@
             'dev_requirement' => true,
         ),
         'yourname/rank-rocket-schema-creator' => array(
-            'pretty_version' => '1.0.0+no-version-set',
-            'version' => '1.0.0.0',
-            'reference' => null,
+            'pretty_version' => 'dev-main',
+            'version' => 'dev-main',
+            'reference' => 'ffb257a1093959f3b253450f26f0c2439b22269a',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
